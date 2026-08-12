@@ -1,0 +1,9 @@
+.Teste{
+    border: 5px 5px 10px black;
+    background-color: yellow;
+    width: 1400px;
+    height: 100px;
+    display: flex;
+    justify-content: end;
+    color: aqua;
+}
